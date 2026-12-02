@@ -49,6 +49,6 @@ build/editdist pair --algorithm hirschberg --trace --input build/pair.fa
 
 <br>
 
-<sub>Reports are in French.</sub>
+<sub>Papers: <a href="https://doi.org/10.1007/s10586-019-02962-w">NvPD</a> · <a href="https://doi.org/10.1093/bioinformatics/btw753">Edlib</a> · <a href="https://doi.org/10.1093/bioinformatics/btaa777">WFA</a> · <a href="https://doi.org/10.1093/bioinformatics/btad074">BiWFA</a> · <a href="https://doi.org/10.1093/bioinformatics/btad701">WFA-GPU</a> · <a href="https://doi.org/10.1093/bioinformatics/btaf112">QuickEd</a> · <a href="https://doi.org/10.4230/LIPIcs.WABI.2024.17">A*PA2</a> · <a href="report/tex/references.bib">All references</a></sub>
 
 </div>
